@@ -1,0 +1,9 @@
+# ===== 核心必需 =====
+mss>=9.0.1              # 快速屏幕抓取
+pywin32>=306            # FindWindow / GetWindowRect / IsIconic / PostMessage
+Pillow>=10.0.0          # 图像基础处理
+numpy>=1.24.0
+scikit-image>=0.22.0    # SSIM 结构相似度（模板比对）
+psutil>=7.2.2
+PySide6>=6.6.0
+rapidocr>=3.10.0
